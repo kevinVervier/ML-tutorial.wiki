@@ -32,9 +32,9 @@ NB: it is important to understand the simpler approaches first and accurately as
 * Statistical Learning arose as a subfield of Statistics and emphasizes models and their interpretability, and precision and uncertainty.
 * More and more accepted that those terms refer to the same thing.
 * Trade-offs:
-** Prediction accuracy versus interpretability: linear models are easy to interpret, but usually are not the best performers
-** Good fit versus overfitting: overfitting the training data decreases the generalization of the model
-** Parsimony versus black-box: number of predictors in the model
+ * Prediction accuracy versus interpretability: linear models are easy to interpret, but usually are not the best performers
+ * Good fit versus overfitting: overfitting the training data decreases the generalization of the model
+ * Parsimony versus black-box: number of predictors in the model
 
 ## Linear Regression
 * Simple approach for supervised learning that assumes a linear dependence between `Y` and `X`, meaning that there exists constant weights `w_i` for each predictor, such as `Y = w_0 + w_1*X_1 + ... + noise`.
