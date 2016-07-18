@@ -5,4 +5,5 @@ All dependencies and additional packages will be listed in each different sectio
 
 #Ressources
 
+[Hastie and Tibshirani Online course](http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/)
 [Introduction to ML with knn applied on iris data](http://www.datacamp.com/community/tutorials/machine-learning-in-r)
