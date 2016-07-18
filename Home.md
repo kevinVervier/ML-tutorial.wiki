@@ -51,6 +51,10 @@ NB: it is important to understand the simpler approaches first and accurately as
 * Backward/Forward selection
 * Embedded-Penalized approaches
 
+## Preparing the data
+### Descriptive statistics
+### Scaling the data
+
 #Ressources
 
 [Hastie and Tibshirani Online course](http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/)
