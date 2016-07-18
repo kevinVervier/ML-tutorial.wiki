@@ -51,6 +51,9 @@ NB: it is important to understand the simpler approaches first and accurately as
  * decision tree: hierarchical organization of decision rules
  * random forest: returns label provided by a majority vote of decision trees
  * support vector machine: maximize margin between different classes 
+* Most of the time, we are more interested into predicting the probability of a class, rather than just a class label.
+* For this reason, linear regression is not a suitable option (negative probability) --> Logistic regression
+* If your data contains more than two classes, there is multiple ways to extend binary classification to multiclass classification (One-versus-All, One-versus-One, ...)
 
 ## Model Selection and Regularization
 ### Train/Validation/Test and Cross-validation
