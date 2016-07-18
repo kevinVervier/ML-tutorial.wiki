@@ -5,6 +5,12 @@ All dependencies and additional packages will be listed in each different sectio
 
 #Topics
 ## Supervised and Unsupervised learning
+### Supervised learning
+Examples: 
+* Customize an email spam detection system.
+* Identify the numbers in a handwritten zip code.
+* Estimate gene expression level based on multiple SNPs alleles ([geno2expr](https://github.com/kevinVervier/geno2expr-ML) approach)
+* Classify a tissue sample into one of several cancer classes, based on a gene expression profile.
 ## Statistical learning
 ## Linear Regression
 ## Classification
