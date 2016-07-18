@@ -30,7 +30,7 @@ NB: it is important to understand the simpler approaches first and accurately as
 ## Statistical learning - Machine learning
 * Machine learning arose as a subfield of Artificial Intelligence and has a greater emphasis on large scale applications and prediction accuracy.
 * Statistical Learning arose as a subfield of Statistics and emphasizes models and their interpretability, and precision and uncertainty.
-
+* More and more accepted that those terms refer to the same thing.
 
 ## Linear Regression
 ## Classification
