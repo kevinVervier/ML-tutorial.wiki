@@ -73,7 +73,10 @@ NB: it is important to understand the simpler approaches first and accurately as
 
 ### Feature selection
 * Backward/Forward selection: iteratively select the best feature subset, implying that some features are not relevant
-* Embedded/Shrinkage approaches: feature selection during the training step (e.g., LASSO), by regularizing/constraining coefficient estimates towards zero.
+* Embedded/Shrinkage approaches: feature selection during the training step, by regularizing/constraining coefficient estimates towards zero.
+ * Ridge regression (L2): keep all coefficients in the same range, but no selection
+ * Lasso (L1): force some of the coefficients to be equal to 0 --> sparse model
+ * Elastic-Net (L1 + L2): combination of ridge and Lasso, leading to sparse model and better handling correlated predictors
 
 ## Preparing the data
 ### Descriptive statistics
