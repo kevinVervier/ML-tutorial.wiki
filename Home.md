@@ -65,7 +65,7 @@ NB: it is important to understand the simpler approaches first and accurately as
  * 20% of the remaining data are used as validation set, especially if there is parameter optimization needed
  * the last 20% of the data are the test/hold-out data, only used when the final model is fitted and estimates test error
  * Main drawback: usually highly depends of the considered random split (need several repeats)
-* Alternative: `K`-fold cross-validation
+* Alternative: `K`-fold cross-validation (e.g. `K` = 5 or 10)
  * randomly divide the data into `K` equal-sized parts.
  * loop for `k` in 1 to `K`: leave out part `k` and fit the model to the other `K-1` combined parts
  * obtain predictions on the `k`-th part
