@@ -60,6 +60,10 @@ NB: it is important to understand the simpler approaches first and accurately as
 * It is important to not use the training error as a performance measure (overfitting)
 * The test error is the average error obtained on a new observations set, not used in the training step.
 * Hold-out a subset of the training observations from the fitting process and estimate test error on it.
+* Here is how to use Train/Validation/Test rule of thumb:
+ * Consider 60% of your data for fitting model
+ * 20% of the remaining data are used as validation set, especially if there is parameter optimization needed
+ * the last 20% of the data are the test/hold-out data, only used when the final model is fitted and estimates test error
 
 ### Feature selection
 * Backward/Forward selection
