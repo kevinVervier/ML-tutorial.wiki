@@ -33,8 +33,11 @@ NB: it is important to understand the simpler approaches first and accurately as
 * More and more accepted that those terms refer to the same thing.
 
 ## Linear Regression
-* Simple approach for supervised learning that assumes a linear dependence between `Y` and `X`
+* Simple approach for supervised learning that assumes a linear dependence between `Y` and `X`, meaning that there exists constant weights `w_i` for each predictor, such as `Y = w_0 + w_1*X_1 + ... + noise`.
 * Although it may seem overly simplistic, linear regression is extremely useful both conceptually and practically.
+* Parameters estimation by least squares reduction: minimizing residuals between ground truth and fitted values.
+* To test if there is a relationship between one predictor and the outcome, we compute a t-statistic and apply a threshold on the p-value.
+
 
 ## Classification
 ## Model Selection and Regularization
