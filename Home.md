@@ -63,6 +63,7 @@ NB: it is important to understand the simpler approaches first and accurately as
 
 ## Preparing the data
 ### Descriptive statistics
+### From qualitative features to dummy variables
 ### Scaling the data
 
 #Ressources
