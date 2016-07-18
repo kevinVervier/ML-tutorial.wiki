@@ -37,7 +37,7 @@ NB: it is important to understand the simpler approaches first and accurately as
 * Although it may seem overly simplistic, linear regression is extremely useful both conceptually and practically.
 * Parameters estimation by least squares reduction: minimizing residuals between ground truth and fitted values.
 * To test if there is a relationship between one predictor and the outcome, we compute a t-statistic and apply a threshold on the p-value.
-* In its simplest version, linear regression does not test correlation between predictors.
+* In its simplest version, linear regression does not test correlation between predictors, which could induce confusion when interpreting coefficients.
 
 ## Classification
 ## Model Selection and Regularization
