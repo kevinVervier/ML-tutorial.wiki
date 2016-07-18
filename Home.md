@@ -33,6 +33,9 @@ NB: it is important to understand the simpler approaches first and accurately as
 * More and more accepted that those terms refer to the same thing.
 
 ## Linear Regression
+* Simple approach for supervised learning that assumes a linear dependence between `Y` and `X`
+* Although it may seem overly simplistic, linear regression is extremely useful both conceptually and practically.
+
 ## Classification
 ## Model Selection and Regularization
 
