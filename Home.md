@@ -83,7 +83,12 @@ NB: it is important to understand the simpler approaches first and accurately as
 ### From qualitative features to dummy variables
 * If some predictors are qualitative (finite number of possible values), it is usually better to create dummy variables to represent the different possible values.
  * From one predictor with `L` possible levels to `L`(-1) binary predictors.
+
 ### Scaling the data
+* Different predictors may have been measured in different units
+* Most of learning approaches are sensible to effect size
+* For those two main reasons, we usually apply a scale function on the data set
+ * Common way: each predictor is rescaled to have a average value = 0 (centered) and a standard deviation equal to 1 (scaled) --> `scale` function in R
 
 #Ressources
 
