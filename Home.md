@@ -72,8 +72,8 @@ NB: it is important to understand the simpler approaches first and accurately as
  * get test error estimation by combining all predictions
 
 ### Feature selection
-* Backward/Forward selection
-* Embedded-Penalized approaches
+* Backward/Forward selection: iteratively select the best feature subset, implying that some features are not relevant
+* Embedded-Penalized approaches: feature selection during the training step (e.g., LASSO)
 
 ## Preparing the data
 ### Descriptive statistics
