@@ -73,7 +73,7 @@ NB: it is important to understand the simpler approaches first and accurately as
 
 ### Feature selection
 * Backward/Forward selection: iteratively select the best feature subset, implying that some features are not relevant
-* Embedded-Penalized approaches: feature selection during the training step (e.g., LASSO)
+* Embedded/Shrinkage approaches: feature selection during the training step (e.g., LASSO), by regularizing/constraining coefficient estimates towards zero.
 
 ## Preparing the data
 ### Descriptive statistics
