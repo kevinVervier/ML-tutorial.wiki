@@ -11,6 +11,13 @@ Examples:
 * Identify the numbers in a handwritten zip code.
 * Estimate gene expression level based on multiple SNPs alleles ([geno2expr](https://github.com/kevinVervier/geno2expr-ML) approach)
 * Classify a tissue sample into one of several cancer classes, based on a gene expression profile.
+
+Idea: 
+* Outcome/response/target measurement `Y`
+** In a regression problem, `Y` is a quantitative variable (e.g., price, gene expression).
+** In a classification problem, `Y` takes values in a finite set (spam/ham, digit 0-9, cancer class).
+* Input/predictor/feature/covariate measurement vector `X`
+
 ## Statistical learning
 ## Linear Regression
 ## Classification
