@@ -81,6 +81,8 @@ NB: it is important to understand the simpler approaches first and accurately as
 ## Preparing the data
 ### Descriptive statistics
 ### From qualitative features to dummy variables
+* If some predictors are qualitative (finite number of possible values), it is usually better to create dummy variables to represent the different possible values.
+ * From one predictor with `L` possible levels to `L`(-1) binary predictors.
 ### Scaling the data
 
 #Ressources
