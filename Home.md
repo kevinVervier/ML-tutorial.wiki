@@ -57,6 +57,10 @@ NB: it is important to understand the simpler approaches first and accurately as
 
 ## Model Selection and Regularization
 ### Train/Validation/Test and Cross-validation
+* It is important to not use the training error as a performance measure (overfitting)
+* The test error is the average error obtained on a new observations set, not used in the training step.
+* Hold-out a subset of the training observations from the fitting process and estimate test error on it.
+
 ### Feature selection
 * Backward/Forward selection
 * Embedded-Penalized approaches
