@@ -10,13 +10,22 @@ Examples:
 * Customize an email spam detection system.
 * Identify the numbers in a handwritten zip code.
 * Estimate gene expression level based on multiple SNPs alleles ([geno2expr](https://github.com/kevinVervier/geno2expr-ML) approach)
-* Classify a tissue sample into one of several cancer classes, based on a gene expression profile.
+* Classify an individual into one of several diagnosis classes, based on multiple phenotypic measurements.
 
 Idea: 
 * Outcome/response/target measurement `Y`
  * In a regression problem, `Y` is a quantitative variable (e.g., price, gene expression).
  * In a classification problem, `Y` takes values in a finite set (spam/ham, digit 0-9, cancer class).
 * Input/predictor/feature/covariate measurement vector `X`
+Based on training data which are pairs `(xi,yi)`, we are interested in i) accurately predicting unseen test cases, ii) understanding which inputs affect the output, iii) assessing the quality of our predictions.
+
+NB: it is important to understand the simpler approaches first and accurately assess performances of different methods in order to select the best model.
+
+### Unsupervised learning
+* Here, no outcome variable, just the set of predictors measured on a set of samples.
+* Objective could be to find groups of samples that behave similarly, find features that behave similarly,...
+* Difficult to know how well your are doing
+* Clustering
 
 ## Statistical learning
 ## Linear Regression
