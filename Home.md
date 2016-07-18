@@ -80,6 +80,10 @@ NB: it is important to understand the simpler approaches first and accurately as
 
 ## Preparing the data
 ### Descriptive statistics
+* Is there any missing data ? There is a whole research field dedicated to how to deal with missing data.
+* Describe variables variation and univariate analysis to get a sense of what could be the important predictors.
+* It is generally a good idea to check for outliers in the data (due to typo, technical noise,...) --> Principal Component Analysis (PCA)
+
 ### From qualitative features to dummy variables
 * If some predictors are qualitative (finite number of possible values), it is usually better to create dummy variables to represent the different possible values.
  * From one predictor with `L` possible levels to `L`(-1) binary predictors.
