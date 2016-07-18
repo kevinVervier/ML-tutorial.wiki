@@ -42,6 +42,8 @@ NB: it is important to understand the simpler approaches first and accurately as
 ## Classification
 ## Model Selection and Regularization
 ### Feature selection
+* Backward/Forward selection
+* Embedded-Penalized approaches
 
 #Ressources
 
