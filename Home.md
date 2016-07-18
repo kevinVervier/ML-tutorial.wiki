@@ -45,6 +45,13 @@ NB: it is important to understand the simpler approaches first and accurately as
 * In case of correlation between predictors, it is usually a good idea to consider _interactions_ between features as additional features.
 
 ## Classification
+* Here, the response `Y` is qualitative and belongs to a finite set of labels.
+* Different algorithms with their own decision rule:
+ * k-nearest neighbours: returns label based on neighbors labels
+ * decision tree: hierarchical organization of decision rules
+ * random forest: returns label provided by a majority vote of decision trees
+ * support vector machine: maximize margin between different classes 
+
 ## Model Selection and Regularization
 ### Train/Validation/Test and Cross-validation
 ### Feature selection
