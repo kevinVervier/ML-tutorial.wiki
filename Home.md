@@ -82,6 +82,8 @@ NB: it is important to understand the simpler approaches first and accurately as
 ### Descriptive statistics
 * Is there any missing data ? There is a whole research field dedicated to how to deal with missing data.
 * Describe variables variation and univariate analysis to get a sense of what could be the important predictors.
+* Check for predictor with a too small variance, that might not be helpful.
+* Missing data raises its own question: do you want to skip any example with 1 missing data ? Does missing data contain useful information (pattern) ?
 * It is generally a good idea to check for outliers in the data (due to typo, technical noise,...) --> Principal Component Analysis (PCA)
 
 ### From qualitative features to dummy variables
